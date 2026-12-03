@@ -1,0 +1,44 @@
+Department: Quality Assurance
+Meeting Date: 2026-11-26
+Meeting Note: it will be good
+Status: Approved
+Reviewer ID: 1028
+Reviewer Name: Buse Yavuz
+Review Comment: -
+
+ID: 1028 | Buse Yavuz | Quality Assurance Manager
+Task: selam
+Estimated Hours: 4
+
+ID: 1029 | Kaan Ozdemir | Software Tester
+Task: benim
+Estimated Hours: 3
+
+ID: 1030 | Esra Akin | Test Automation Engineer
+Task: adım
+Estimated Hours: 2
+
+ID: 1031 | Baris Cetin | Software Tester
+Task: adal
+Estimated Hours: 1
+
+ID: 1032 | Damla Aslan | Quality Assurance Engineer
+Task: ve ben buraya
+Estimated Hours: 9
+
+ID: 1033 | Eren Simsek | Test Automation Engineer
+Task: size
+Estimated Hours: 8
+
+ID: 1034 | Yagmur Can | Software Tester
+Task: minecraft 2
+Estimated Hours: 7
+
+ID: 1035 | Firat Guler | Quality Assurance Engineer
+Task: için geldim
+Estimated Hours: 6
+
+Number of employees: 8
+Total estimated hours: 40
+Average estimated hours: 5.00
+
